@@ -77,7 +77,8 @@ status: 'dnd'
   client.slashCommands = new Collection();
   client.commands = new Collection();
    
-  client.login(TOKEN).catch((e) => { console.log((e.message).red.bold) })
+client.login(process.env.TOKEN)
+client.login(process.env.TOKEN).catch((e) => { console.log((e.message).red.bold) })
   
   
   const express = require('express');
