@@ -1,5 +1,5 @@
 
-const token = '' // توكن البوت 
+const token = process.env.TOKEN
 const statusname = `Vorget Team` // الاسم ب حاله البوت
 
   
